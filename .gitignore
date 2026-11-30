@@ -1,0 +1,25 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local application data
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+database/*.db-*
+database/*.sqlite-*
+
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
